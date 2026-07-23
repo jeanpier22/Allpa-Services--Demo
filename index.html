@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Allpa · Soluciones Digitales para Candidatos</title>
+  <meta name="description" content="Presencia digital, IA y automatización para campañas electorales modernas." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ===== NAV ===== -->
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#inicio" class="brand">
+        <span class="brand__logo">A</span>
+        <span class="brand__name">Allpa</span>
+      </a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#contacto" class="btn btn--sm">Solicitar demo</a>
+      </nav>
+      <button class="nav__toggle" id="navToggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero__glow"></div>
+    <div class="container hero__inner">
+      <span class="pill">🚀 Campañas potenciadas con Inteligencia Artificial</span>
+      <h1>Lleva tu campaña<br /><span class="grad">al siguiente nivel digital</span></h1>
+      <p class="hero__sub">
+        Presencia web profesional, asistentes con IA 24/7, automatización de WhatsApp y
+        análisis de datos. Todo lo que un candidato moderno necesita, en un solo lugar.
+      </p>
+      <div class="hero__cta">
+        <a href="#servicios" class="btn btn--primary">Ver servicios</a>
+        <a href="#contacto" class="btn btn--ghost">Hablar con un asesor</a>
+      </div>
+      <div class="hero__stats">
+        <div><strong>20+</strong><span>Servicios integrados</span></div>
+        <div><strong>24/7</strong><span>Atención con IA</span></div>
+        <div><strong>100%</strong><span>Automatizado</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICIOS ===== -->
+  <section class="services" id="servicios">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Nuestros servicios</span>
+        <h2>Todo lo que tu campaña necesita</h2>
+        <p>Explora las soluciones. Usa el buscador para encontrar lo que te interesa.</p>
+      </div>
+
+      <div class="services__tools">
+        <input type="search" id="searchInput" class="search" placeholder="🔎 Buscar un servicio (ej. WhatsApp, encuestas, IA...)" />
+      </div>
+
+      <div class="grid" id="servicesGrid"><!-- generado por JS --></div>
+
+      <p class="no-results" id="noResults" hidden>No encontramos servicios para tu búsqueda 😕</p>
+    </div>
+  </section>
+
+  <!-- ===== CTA / CONTACTO ===== -->
+  <section class="cta" id="contacto">
+    <div class="container cta__inner">
+      <h2>¿Listo para digitalizar tu campaña?</h2>
+      <p>Cuéntanos de tu candidatura y armamos un plan a tu medida.</p>
+      <a href="mailto:contacto@allpa.com" class="btn btn--primary btn--lg">Escríbenos ahora</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="brand">
+        <span class="brand__logo">A</span>
+        <span class="brand__name">Allpa</span>
+      </div>
+      <p>© <span id="year"></span> Allpa · Soluciones digitales para candidatos.</p>
+    </div>
+  </footer>
+
+  <!-- Botón volver arriba -->
+  <button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
